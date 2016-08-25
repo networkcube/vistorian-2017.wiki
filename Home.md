@@ -1,4 +1,4 @@
-This wiki contains the manual and other explanations for the Vistorian.
+This wiki contains the manual and other explanations for the Vistorian. In case of troubles email to benj.bach@gmail.com.
 
 # Index
 
